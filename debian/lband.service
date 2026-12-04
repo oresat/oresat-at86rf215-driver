@@ -3,7 +3,7 @@ Description=AT86RF215 L-Band radio daemon
 After=network.target
 
 [Service]
-ExecStart=/usr/bin/lband_daemon --config /etc/oresat/lband.toml --rx-port 10026
+ExecStart=/usr/bin/lband_daemon --config /etc/oresat/lband.toml --rx-port 10025
 Restart=on-failure
 RestartSec=2
 
